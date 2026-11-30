@@ -1,0 +1,415 @@
+{
+  "synthetic_listeria_lims_data": {
+    "rows": 3000,
+    "columns": 25,
+    "duplicate_rows": 0,
+    "fields": {
+      "lims_data_key": {
+        "excel_types": {
+          "s": 3000
+        },
+        "pandas_dtype": "str",
+        "missing": 0,
+        "distinct": 3000
+      },
+      "hazard_label": {
+        "excel_types": {
+          "s": 3000
+        },
+        "pandas_dtype": "str",
+        "missing": 0,
+        "distinct": 1
+      },
+      "judge_result": {
+        "excel_types": {
+          "s": 3000
+        },
+        "pandas_dtype": "str",
+        "missing": 0,
+        "distinct": 2
+      },
+      "src_route": {
+        "excel_types": {
+          "s": 3000
+        },
+        "pandas_dtype": "str",
+        "missing": 0,
+        "distinct": 2
+      },
+      "data_source": {
+        "excel_types": {
+          "s": 3000
+        },
+        "pandas_dtype": "str",
+        "missing": 0,
+        "distinct": 1
+      },
+      "expr_iem_nm": {
+        "excel_types": {
+          "s": 3000
+        },
+        "pandas_dtype": "str",
+        "missing": 0,
+        "distinct": 4
+      },
+      "result_value": {
+        "excel_types": {
+          "s": 3000
+        },
+        "pandas_dtype": "str",
+        "missing": 0,
+        "distinct": 8
+      },
+      "result_value_num": {
+        "excel_types": {
+          "n": 12
+        },
+        "pandas_dtype": "float64",
+        "missing": 2988,
+        "distinct": 2
+      },
+      "judge_stdr": {
+        "excel_types": {
+          "s": 41
+        },
+        "pandas_dtype": "str",
+        "missing": 2959,
+        "distinct": 3
+      },
+      "judge_stdr_num": {
+        "excel_types": {},
+        "pandas_dtype": "float64",
+        "missing": 3000,
+        "distinct": 0
+      },
+      "inspct_instt_code": {
+        "excel_types": {
+          "s": 3000
+        },
+        "pandas_dtype": "str",
+        "missing": 0,
+        "distinct": 8
+      },
+      "prdlst_code": {
+        "excel_types": {
+          "s": 3000
+        },
+        "pandas_dtype": "str",
+        "missing": 0,
+        "distinct": 6
+      },
+      "train_prdlst_code": {
+        "excel_types": {
+          "s": 2992
+        },
+        "pandas_dtype": "str",
+        "missing": 8,
+        "distinct": 5
+      },
+      "train_prdlst_nm": {
+        "excel_types": {
+          "s": 3000
+        },
+        "pandas_dtype": "str",
+        "missing": 0,
+        "distinct": 5
+      },
+      "train_prdlst_code_2": {
+        "excel_types": {
+          "s": 3000
+        },
+        "pandas_dtype": "str",
+        "missing": 0,
+        "distinct": 6
+      },
+      "train_prdlst_nm_2": {
+        "excel_types": {
+          "s": 3000
+        },
+        "pandas_dtype": "str",
+        "missing": 0,
+        "distinct": 6
+      },
+      "prduct_nm": {
+        "excel_types": {
+          "s": 3000
+        },
+        "pandas_dtype": "str",
+        "missing": 0,
+        "distinct": 20
+      },
+      "mnfctur_cmpny_nm": {
+        "excel_types": {
+          "s": 1496
+        },
+        "pandas_dtype": "str",
+        "missing": 1504,
+        "distinct": 7
+      },
+      "mnfctur_de": {
+        "excel_types": {
+          "s": 3000
+        },
+        "pandas_dtype": "str",
+        "missing": 0,
+        "distinct": 512
+      },
+      "date_basis": {
+        "excel_types": {
+          "s": 3000
+        },
+        "pandas_dtype": "str",
+        "missing": 0,
+        "distinct": 3
+      },
+      "addr": {
+        "excel_types": {
+          "s": 3000
+        },
+        "pandas_dtype": "str",
+        "missing": 0,
+        "distinct": 769
+      },
+      "addr_source": {
+        "excel_types": {
+          "s": 3000
+        },
+        "pandas_dtype": "str",
+        "missing": 0,
+        "distinct": 5
+      },
+      "legal_dong_code": {
+        "excel_types": {
+          "n": 2779
+        },
+        "pandas_dtype": "float64",
+        "missing": 221,
+        "distinct": 8
+      },
+      "lat": {
+        "excel_types": {
+          "n": 3000
+        },
+        "pandas_dtype": "float64",
+        "missing": 0,
+        "distinct": 2978
+      },
+      "lon": {
+        "excel_types": {
+          "n": 3000
+        },
+        "pandas_dtype": "float64",
+        "missing": 0,
+        "distinct": 2975
+      }
+    },
+    "coordinate_bounds": {
+      "lat": [
+        34.679544,
+        37.510188
+      ],
+      "lon": [
+        127.031397,
+        129.049466
+      ]
+    },
+    "coordinates_out_of_range": 0,
+    "duplicate_keys": 0,
+    "coordinate_pairs": 3000,
+    "date_basis": {
+      "제조일": 2285,
+      "의뢰일": 453,
+      "선적일": 262
+    },
+    "address_sources": {
+      "제조사소재지": 2096,
+      "업소주소": 312,
+      "인허가대장": 255,
+      "해외제조업소": 221,
+      "제조사소재지(보완)": 116
+    },
+    "date": {
+      "first": "2025-01-01",
+      "last": "2026-10-13",
+      "distinct": 512,
+      "invalid": 0
+    },
+    "date_ranges_by_basis": {
+      "선적일": {
+        "first": "2025-01-04",
+        "last": "2026-10-12",
+        "distinct": 83,
+        "invalid": 0
+      },
+      "의뢰일": {
+        "first": "2025-01-09",
+        "last": "2026-10-08",
+        "distinct": 130,
+        "invalid": 0
+      },
+      "제조일": {
+        "first": "2025-01-01",
+        "last": "2026-10-13",
+        "distinct": 445,
+        "invalid": 0
+      }
+    }
+  },
+  "synthetic_weather_daily_101d": {
+    "rows": 5564,
+    "columns": 6,
+    "duplicate_rows": 0,
+    "fields": {
+      "weather_date": {
+        "excel_types": {
+          "s": 5564
+        },
+        "pandas_dtype": "str",
+        "missing": 0,
+        "distinct": 756
+      },
+      "avg_temp": {
+        "excel_types": {
+          "n": 5564
+        },
+        "pandas_dtype": "float64",
+        "missing": 0,
+        "distinct": 400
+      },
+      "avg_humidity": {
+        "excel_types": {
+          "n": 5564
+        },
+        "pandas_dtype": "float64",
+        "missing": 0,
+        "distinct": 617
+      },
+      "avg_solar_rad": {
+        "excel_types": {
+          "n": 5564
+        },
+        "pandas_dtype": "float64",
+        "missing": 0,
+        "distinct": 1959
+      },
+      "lat": {
+        "excel_types": {
+          "n": 5564
+        },
+        "pandas_dtype": "float64",
+        "missing": 0,
+        "distinct": 8
+      },
+      "lon": {
+        "excel_types": {
+          "n": 5564
+        },
+        "pandas_dtype": "float64",
+        "missing": 0,
+        "distinct": 8
+      }
+    },
+    "coordinate_bounds": {
+      "lat": [
+        34.707359,
+        37.48164
+      ],
+      "lon": [
+        127.057188,
+        129.022362
+      ]
+    },
+    "coordinates_out_of_range": 0,
+    "date": {
+      "first": "2024-09-18",
+      "last": "2026-10-13",
+      "distinct": 756,
+      "invalid": 0
+    },
+    "duplicate_day_coordinate_keys": 0,
+    "calendar_days": 756,
+    "dates_missing_everywhere": 0,
+    "sites": [
+      {
+        "lat": 34.707359,
+        "lon": 127.615567,
+        "days": 684,
+        "first": "2024-09-18",
+        "last": "2026-10-13",
+        "missing_calendar": 72,
+        "missing_inside": 72,
+        "first_missing": "2024-09-27"
+      },
+      {
+        "lat": 35.340835,
+        "lon": 129.022362,
+        "days": 704,
+        "first": "2024-09-18",
+        "last": "2026-10-13",
+        "missing_calendar": 52,
+        "missing_inside": 52,
+        "first_missing": "2024-10-13"
+      },
+      {
+        "lat": 35.984201,
+        "lon": 127.057188,
+        "days": 690,
+        "first": "2024-09-18",
+        "last": "2026-10-13",
+        "missing_calendar": 66,
+        "missing_inside": 66,
+        "first_missing": "2024-09-20"
+      },
+      {
+        "lat": 36.890258,
+        "lon": 127.125767,
+        "days": 699,
+        "first": "2024-09-18",
+        "last": "2026-10-13",
+        "missing_calendar": 57,
+        "missing_inside": 57,
+        "first_missing": "2024-09-28"
+      },
+      {
+        "lat": 36.974438,
+        "lon": 127.213428,
+        "days": 693,
+        "first": "2024-09-18",
+        "last": "2026-10-13",
+        "missing_calendar": 63,
+        "missing_inside": 63,
+        "first_missing": "2024-10-09"
+      },
+      {
+        "lat": 36.982214,
+        "lon": 127.468649,
+        "days": 696,
+        "first": "2024-09-18",
+        "last": "2026-10-13",
+        "missing_calendar": 60,
+        "missing_inside": 60,
+        "first_missing": "2024-09-30"
+      },
+      {
+        "lat": 37.245584,
+        "lon": 127.382436,
+        "days": 704,
+        "first": "2024-09-18",
+        "last": "2026-10-13",
+        "missing_calendar": 52,
+        "missing_inside": 52,
+        "first_missing": "2024-09-21"
+      },
+      {
+        "lat": 37.48164,
+        "lon": 128.049767,
+        "days": 694,
+        "first": "2024-09-18",
+        "last": "2026-10-13",
+        "missing_calendar": 62,
+        "missing_inside": 62,
+        "first_missing": "2024-09-23"
+      }
+    ]
+  }
+}
